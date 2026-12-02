@@ -85,11 +85,11 @@ export type Subsidiary = {
 
 /** Owner-confirmed launch destinations. Do not rewrite these. */
 const LIVE_URLS = {
-  academy: "https://ndhacademy.lovable.app",
-  agency: "https://agency.ndh.com.ng",
-  shopos: "https://ndhshopos.lovable.app",
-  schoolos: "https://ndhschoolos.lovable.app",
-  farmfund: "https://ndhfarmfund.lovable.app",
+  academy: "https://academy.ndhnet.com",
+  agency: "https://agency.ndhnet.com",
+  shopos: "https://shopos.ndhnet.com",
+  schoolos: "https://schoolos.ndhnet.com",
+  farmfund: "https://farmfund.ndhnet.com",
 } as const;
 
 export const SUBSIDIARIES: Subsidiary[] = [
@@ -99,7 +99,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     accent: "iris",
     state: "live",
     categories: ["education"],
-    domain: "ndhacademy.lovable.app",
+    domain: "academy.ndhnet.com",
     href: LIVE_URLS.academy,
     external: true,
   },
@@ -109,7 +109,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     accent: "sky",
     state: "live",
     categories: ["enterprise"],
-    domain: "agency.ndh.com.ng",
+    domain: "agency.ndhnet.com",
     href: LIVE_URLS.agency,
     external: true,
   },
@@ -119,7 +119,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     accent: "amber",
     state: "live",
     categories: ["commerce"],
-    domain: "ndhshopos.lovable.app",
+    domain: "shopos.ndhnet.com",
     href: LIVE_URLS.shopos,
     external: true,
   },
@@ -129,7 +129,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     accent: "cyan",
     state: "live",
     categories: ["education", "infrastructure"],
-    domain: "ndhschoolos.lovable.app",
+    domain: "schoolos.ndhnet.com",
     href: LIVE_URLS.schoolos,
     external: true,
   },
@@ -139,7 +139,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     accent: "emerald",
     state: "live",
     categories: ["agriculture"],
-    domain: "ndhfarmfund.lovable.app",
+    domain: "farmfund.ndhnet.com",
     href: LIVE_URLS.farmfund,
     external: true,
   },

@@ -97,7 +97,7 @@ export const NEWS_POSTS: NewsPost[] = [
       {
         paragraphs: [
           "NDH SchoolOS is now a complete operating system for modern schools and colleges. One platform runs the whole academic year: student admissions, continuous assessment (CA and exams), auto-graded report cards, school fees and receipts in naira, staff payroll and a parent portal.",
-          "It is built for every kind of school — nursery, primary, secondary and colleges — and it is available today at ndhschoolos.lovable.app.",
+          "It is built for every kind of school — nursery, primary, secondary and colleges — and it is available today at schoolos.ndhnet.com.",
         ],
       },
       {

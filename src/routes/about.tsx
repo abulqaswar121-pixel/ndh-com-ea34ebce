@@ -175,7 +175,7 @@ function About() {
             ))}
           </div>
           <div className="official-profile-links">
-            <a href="https://ndhacademy.lovable.app" className="family-text-link">
+            <a href="https://academy.ndhnet.com" className="family-text-link">
               Explore the official Academy <ArrowUpRight size={16} />
             </a>
             <a href="/verify" className="family-text-link">

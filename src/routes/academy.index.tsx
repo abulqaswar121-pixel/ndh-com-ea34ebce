@@ -96,7 +96,7 @@ function Academy() {
             availability.
           </p>
           <div className="official-profile-links">
-            <a href="https://ndhacademy.lovable.app">Open the official Academy ↗</a>
+            <a href="https://academy.ndhnet.com">Open the official Academy ↗</a>
             <Link to="/verify">Verify a certificate ↗</Link>
           </div>
         </section>
