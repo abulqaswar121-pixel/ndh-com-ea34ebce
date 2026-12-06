@@ -98,7 +98,7 @@ function About() {
                     Explore {t(`eco.${item.id}.name` as never)} <ArrowUpRight size={15} />
                   </a>
                 ) : (
-                  <span className="family-small">In the pipeline — not yet available.</span>
+                  <span className="family-small">Coming soon.</span>
                 )}
               </article>
             ))}
@@ -163,8 +163,8 @@ function About() {
             specialized schools.
           </h2>
           <p>
-            Structured video lessons, pre-project readiness quizzes and capstone deliverables — with
-            signed, cryptographically verifiable certificates.
+            Short video lessons, quick quizzes, and real final projects — with verified certificates
+            anyone can check online.
           </p>
           <div className="family-values">
             {ACADEMY_SCHOOLS.map((school) => (

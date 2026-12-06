@@ -22,3 +22,9 @@ export function canUseStudio(roles: readonly AppRole[] | null | undefined): bool
 export function isAdminRole(roles: readonly AppRole[] | null | undefined): boolean {
   return Boolean(roles?.includes("admin"));
 }
+
+/** Non-admin staff cannot view the admin-only daily tab; fall back to captions so the stage is never blank. */
+export function resolveStudioTab<T extends string>(tab: T, isAdmin: boolean): T {
+  if (tab === "daily" && !isAdmin) return "captions" as T;
+  return tab;
+}

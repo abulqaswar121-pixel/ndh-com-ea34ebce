@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { useAuth } from "@/lib/auth";
+import { resolveStudioTab } from "@/lib/studio/access";
 import { NdhFamilySymbol } from "@/components/NdhFamilySymbol";
 import { STUDIO_KITS, getKit, type StudioBrandId } from "@/lib/studio/kits";
 import {
@@ -151,7 +152,8 @@ export function StudioApp({ scope }: { scope: "admin" | "staff" }) {
   };
 
   const visibleTabs = TABS.filter((item) => item.id !== "daily" || isAdmin);
-  const current = visibleTabs.find((item) => item.id === tab) ?? visibleTabs[0];
+  const activeTab: StudioTab = resolveStudioTab(tab, isAdmin);
+  const current = visibleTabs.find((item) => item.id === activeTab) ?? visibleTabs[0];
   const CurrentIcon = current.icon;
   const currentIndex = visibleTabs.indexOf(current) + 1;
   const openTab = (id: StudioTab) => {
@@ -289,7 +291,7 @@ export function StudioApp({ scope }: { scope: "admin" | "staff" }) {
 
         <div className="studio-body">
           {/* --------------------------------------------------- brand selector */}
-          {tab !== "daily" ? <><section className="studio-panel studio-brandbar" aria-label="Business selector">
+          {activeTab !== "daily" ? <><section className="studio-panel studio-brandbar" aria-label="Business selector">
             <div className="studio-brandbar-main">
               <label className="studio-label" htmlFor="studio-business">
                 Posting as
@@ -407,8 +409,8 @@ export function StudioApp({ scope }: { scope: "admin" | "staff" }) {
                 <Button variant="ghost"
                   key={item.id}
                   type="button"
-                  className={tab === item.id ? "is-active" : undefined}
-                  aria-current={tab === item.id ? "page" : undefined}
+                  className={activeTab === item.id ? "is-active" : undefined}
+                  aria-current={activeTab === item.id ? "page" : undefined}
                   onClick={() => setTab(item.id)}
                 >
                   <Icon size={15} aria-hidden="true" />
@@ -419,13 +421,13 @@ export function StudioApp({ scope }: { scope: "admin" | "staff" }) {
           </nav>
 
           <div className="studio-stage">
-            {tab === "daily" && isAdmin ? <DailyPhotoPanel /> : null}
-            {tab === "captions" ? <CaptionPanel /> : null}
-            {tab === "flyer" ? <FlyerPanel /> : null}
-            {tab === "motion" ? <MotionPanel /> : null}
-            {tab === "calendar" ? <CalendarPanel onGenerate={runHolidayCampaign} /> : null}
-            {tab === "archive" ? <ArchivePanel /> : null}
-            {tab === "newsroom" ? <NewsroomPanel /> : null}
+            {activeTab === "daily" && isAdmin ? <DailyPhotoPanel /> : null}
+            {activeTab === "captions" ? <CaptionPanel /> : null}
+            {activeTab === "flyer" ? <FlyerPanel /> : null}
+            {activeTab === "motion" ? <MotionPanel /> : null}
+            {activeTab === "calendar" ? <CalendarPanel onGenerate={runHolidayCampaign} /> : null}
+            {activeTab === "archive" ? <ArchivePanel /> : null}
+            {activeTab === "newsroom" ? <NewsroomPanel /> : null}
           </div>
         </div>
       </div>

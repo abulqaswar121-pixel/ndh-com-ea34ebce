@@ -8,9 +8,9 @@
  * Everything here is plain data with no browser APIs, so it is safe to import
  * at module scope on the Cloudflare Workers edge runtime.
  *
- * Status vocabulary (owner-confirmed):
- *   live    → "Active Product"      — launched and open today
- *   coming  → "In Development"      — being built, no onboarding yet
+ * Status vocabulary:
+ *   live    → "Open now"     — launched and ready to use today
+ *   coming  → "Coming soon"  — being built, not open yet
  */
 import {
   BookOpen,
@@ -32,19 +32,43 @@ import {
  * Categories — drive the interactive directory filter
  * ------------------------------------------------------------------ */
 
-export type CategoryId = "enterprise" | "education" | "agriculture" | "commerce" | "infrastructure";
+export type CategoryId = "tech-work" | "software" | "commerce" | "impact";
 
 export const ECOSYSTEM_CATEGORIES: {
   id: CategoryId;
   label: string;
+  blurb: string;
   icon: LucideIcon;
   tone: "sky" | "iris" | "violet" | "cyan";
 }[] = [
-  { id: "enterprise", label: "Enterprise & technology", icon: BriefcaseBusiness, tone: "sky" },
-  { id: "education", label: "Education & talent", icon: BookOpen, tone: "iris" },
-  { id: "agriculture", label: "Agriculture & investment", icon: Sprout, tone: "violet" },
-  { id: "commerce", label: "Commerce & retail", icon: ShoppingBag, tone: "sky" },
-  { id: "infrastructure", label: "Infrastructure & services", icon: School, tone: "cyan" },
+  {
+    id: "tech-work",
+    label: "Tech & Digital Work",
+    blurb: "Learn practical digital skills or hire our team to design and build for you.",
+    icon: BriefcaseBusiness,
+    tone: "sky",
+  },
+  {
+    id: "software",
+    label: "Business Software",
+    blurb: "Ready-to-use platforms for shops, schools, and growing teams.",
+    icon: Cloud,
+    tone: "cyan",
+  },
+  {
+    id: "commerce",
+    label: "Commerce & Payments",
+    blurb: "Everyday online shopping, local parcel delivery, and simple payments.",
+    icon: ShoppingBag,
+    tone: "iris",
+  },
+  {
+    id: "impact",
+    label: "Agri, Living & Impact",
+    blurb: "Verified farming cycles, health, travel, and community support.",
+    icon: Sprout,
+    tone: "violet",
+  },
 ];
 
 /* ------------------------------------------------------------------ *
@@ -98,7 +122,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: BookOpen,
     accent: "iris",
     state: "live",
-    categories: ["education"],
+    categories: ["tech-work"],
     domain: "academy.ndhnet.com",
     href: LIVE_URLS.academy,
     external: true,
@@ -108,7 +132,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: BriefcaseBusiness,
     accent: "sky",
     state: "live",
-    categories: ["enterprise"],
+    categories: ["tech-work"],
     domain: "agency.ndhnet.com",
     href: LIVE_URLS.agency,
     external: true,
@@ -118,7 +142,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: ShoppingBag,
     accent: "amber",
     state: "live",
-    categories: ["commerce"],
+    categories: ["software"],
     domain: "shopos.ndhnet.com",
     href: LIVE_URLS.shopos,
     external: true,
@@ -128,7 +152,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: School,
     accent: "cyan",
     state: "live",
-    categories: ["education", "infrastructure"],
+    categories: ["software"],
     domain: "schoolos.ndhnet.com",
     href: LIVE_URLS.schoolos,
     external: true,
@@ -138,7 +162,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: Sprout,
     accent: "emerald",
     state: "live",
-    categories: ["agriculture"],
+    categories: ["impact"],
     domain: "farmfund.ndhnet.com",
     href: LIVE_URLS.farmfund,
     external: true,
@@ -158,7 +182,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: Cloud,
     accent: "sky",
     state: "coming",
-    categories: ["enterprise"],
+    categories: ["software"],
     domain: "cloud.ndhnet.com",
     href: "",
     external: false,
@@ -168,7 +192,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: Truck,
     accent: "amber",
     state: "coming",
-    categories: ["commerce", "infrastructure"],
+    categories: ["commerce"],
     domain: "express.ndhnet.com",
     href: "",
     external: false,
@@ -178,7 +202,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: CreditCard,
     accent: "violet",
     state: "coming",
-    categories: ["enterprise"],
+    categories: ["commerce"],
     domain: "pay.ndhnet.com",
     href: "",
     external: false,
@@ -188,7 +212,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: Plane,
     accent: "cyan",
     state: "coming",
-    categories: ["infrastructure"],
+    categories: ["impact"],
     domain: "travel.ndhnet.com",
     href: "",
     external: false,
@@ -198,7 +222,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: HeartPulse,
     accent: "rose",
     state: "coming",
-    categories: ["infrastructure"],
+    categories: ["impact"],
     domain: "health.ndhnet.com",
     href: "",
     external: false,
@@ -208,7 +232,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     icon: HandHeart,
     accent: "emerald",
     state: "coming",
-    categories: ["education"],
+    categories: ["impact"],
     domain: "foundation.ndhnet.com",
     href: "",
     external: false,
@@ -233,12 +257,12 @@ export const LIVE_SUBSIDIARY_COUNT = LIVE_SUBSIDIARIES.length;
 export const COMING_SUBSIDIARY_COUNT = COMING_SUBSIDIARIES.length;
 
 export const STATE_LABEL: Record<LaunchState, string> = {
-  live: "Active Product",
-  coming: "In Development",
+  live: "Open now",
+  coming: "Coming soon",
 };
 
 export const STATE_ACTION: Record<LaunchState, string> = {
-  live: "Launch Platform",
+  live: "Open Platform",
   coming: "Read Overview",
 };
 

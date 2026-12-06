@@ -30,7 +30,7 @@ import heroImgSmall from "@/assets/covers/hero-gateway-640.webp";
 
 const title = "NAJEEB DIGITAL HUB (NDH) | One Gateway. Twelve Businesses.";
 const description =
-  "NDH is Nigeria's Open Gateway to digital business: Academy, Agency, ShopOS, SchoolOS and FarmFund are live today, with Mall, Cloud, Express, Pay, Travel, Health and Foundation in development.";
+  "NDH brings together twelve businesses across tech, business software, commerce, and community impact. Academy, Agency, ShopOS, SchoolOS, and FarmFund are open today.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -131,13 +131,12 @@ function Home() {
             <span>Twelve businesses</span> built for real life.
           </h1>
           <p className="nx-hero-lead">
-            Practical digital skills, managed engineering, cloud storefronts, school systems and
-            verified farm investment — five platforms live today, seven more being built. Every NDH
-            product shares one standard of trust.
+            Learn digital skills, hire our tech team, launch an online shop, run a school, or back
+            real farming cycles — five platforms open today, seven more on the way.
           </p>
           <div className="nx-hero-actions">
             <Link to="/businesses" className="nx-btn nx-btn-primary">
-              Explore the ecosystem <ArrowRight size={17} />
+              See all businesses <ArrowRight size={17} />
             </Link>
             <Link to="/news" className="nx-btn nx-btn-glass">
               <Newspaper size={16} /> Read the newsroom
@@ -149,10 +148,9 @@ function Home() {
                 <Layers size={16} />
               </span>
               <p className="ndh-metric-num">{SUBSIDIARIES.length}</p>
-              <p className="ndh-metric-title">Ecosystem Businesses</p>
+              <p className="ndh-metric-title">NDH Businesses</p>
               <p className="ndh-metric-sub">
-                {LIVE_SUBSIDIARY_COUNT} live platforms · {COMING_SUBSIDIARY_COUNT} in active
-                development
+                {LIVE_SUBSIDIARY_COUNT} open today · {COMING_SUBSIDIARY_COUNT} coming soon
               </p>
             </div>
             <div className="ndh-metric">
@@ -160,19 +158,19 @@ function Home() {
                 <Rocket size={16} />
               </span>
               <p className="ndh-metric-num">{LIVE_SUBSIDIARY_COUNT}</p>
-              <p className="ndh-metric-title">Active Platforms</p>
+              <p className="ndh-metric-title">Open Right Now</p>
               <p className="ndh-metric-sub">
-                Agency, Academy, ShopOS, SchoolOS &amp; FarmFund ready today
+                Academy, Agency, ShopOS, SchoolOS &amp; FarmFund
               </p>
             </div>
             <div className="ndh-metric">
               <span className="ndh-metric-icon" aria-hidden="true">
                 <Sparkles size={16} />
               </span>
-              <p className="ndh-metric-num">1</p>
-              <p className="ndh-metric-title">Open Gateway</p>
+              <p className="ndh-metric-num">4</p>
+              <p className="ndh-metric-title">Clear Focus Areas</p>
               <p className="ndh-metric-sub">
-                Tech, commerce, education, finance &amp; logistics under one standard
+                Tech &amp; Work, Business Software, Commerce, and Living &amp; Impact
               </p>
             </div>
           </div>
@@ -187,15 +185,14 @@ function Home() {
         <div className="nx-wrap">
           <div className="ndh-head">
             <div>
-              <p className="nx-eyebrow">Ready &amp; active</p>
+              <p className="nx-eyebrow">Open now</p>
               <h2>Five platforms you can use today</h2>
               <p className="ndh-head-lead">
-                Every card below launches the real product in a new tab. Read the overview first if
-                you want the detail.
+                Open any platform straight away, or read its short overview first.
               </p>
             </div>
             <Link to="/businesses" className="ndh-head-link">
-              Directory <ArrowRight size={15} />
+              Browse by group <ArrowRight size={15} />
             </Link>
           </div>
           <div className="ndh-grid">
@@ -211,11 +208,11 @@ function Home() {
         <div className="nx-wrap">
           <div className="ndh-head is-dark">
             <div>
-              <p className="nx-eyebrow">In build · launching soon</p>
+              <p className="nx-eyebrow">Coming soon</p>
               <h2>Seven platforms on the way</h2>
               <p className="ndh-head-lead">
-                Each of these is scoped and in development. We announce the opening day in the
-                newsroom instead of publishing a date we cannot keep.
+                We are building these next and will announce each opening day in our newsroom when
+                it is ready.
               </p>
             </div>
           </div>
@@ -236,18 +233,18 @@ function Home() {
             {[
               {
                 icon: ShieldCheck,
-                t: "Written scope, then money",
-                b: "Every engagement, subscription and investment has terms before payment — never after.",
+                t: "Clear terms before you pay",
+                b: "Every service, plan, and farm cycle has clear terms up front — never hidden surprises.",
               },
               {
                 icon: Users,
                 t: "Real people on support",
-                b: "Project managers, instructors, operators and consultants you can actually reach.",
+                b: "Project managers, teachers, farm leads, and advisors you can actually reach.",
               },
               {
                 icon: Rocket,
-                t: "Built to hand off",
-                b: "Exports, certificates and records stay yours. Nothing is locked behind NDH forever.",
+                t: "Your work stays yours",
+                b: "Your websites, certificates, school records, and shop data always belong to you.",
               },
             ].map(({ icon: Icon, t, b }) => (
               <div className="ndh-trust-item" key={t}>

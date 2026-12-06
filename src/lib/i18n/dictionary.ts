@@ -115,14 +115,18 @@ export const en = {
   "home.cta.title": "Not sure which door to open?",
   "home.cta.body":
     "Tell us what you need in one sentence. The team will point you to the right business and take it from there.",
-  "eco.category.enterprise.name": "Enterprise Digital Delivery",
-  "eco.category.enterprise.blurb":
-    "Managed engineering, design and AI delivery through dedicated PM teams.",
-  "eco.category.education.name": "Education & Tech Talent",
-  "eco.category.education.blurb": "60 practical AI-skills courses across 6 specialized schools.",
-  "eco.category.infrastructure.name": "Pipeline Platforms",
-  "eco.category.infrastructure.blurb":
-    "SchoolOS, Express, Pay, Travel and NDH Health in development.",
+  "eco.category.tech-work.name": "Tech & Digital Work",
+  "eco.category.tech-work.blurb":
+    "Learn practical digital skills or hire our team to design and build for you.",
+  "eco.category.software.name": "Business Software",
+  "eco.category.software.blurb":
+    "Ready-to-use platforms for shops, schools, and growing teams.",
+  "eco.category.commerce.name": "Commerce & Payments",
+  "eco.category.commerce.blurb":
+    "Everyday online shopping, local parcel delivery, and simple payments.",
+  "eco.category.impact.name": "Agri, Living & Impact",
+  "eco.category.impact.blurb":
+    "Verified farming cycles, health, travel, and community support.",
   "eco.agency.name": BUSINESS_PROFILES.agency.name,
   "eco.agency.tagline": BUSINESS_PROFILES.agency.tagline,
   "eco.agency.description": BUSINESS_PROFILES.agency.description,
@@ -217,12 +221,6 @@ export const en = {
   "metric.courses": "Practical AI-skills courses",
   "metric.schools": "Specialized Academy schools",
   "metric.departments": "Agency service departments",
-  "eco.category.agriculture.name": "Agriculture & Cooperative Farming",
-  "eco.category.agriculture.blurb":
-    "Farm-cycle contributions, transparent equity and harvest profit distribution.",
-  "eco.category.commerce.name": "Commerce & Retail Infrastructure",
-  "eco.category.commerce.blurb":
-    "Multi-vendor digital and physical storefronts, shipping and checkout.",
   "eco.agency.category": BUSINESS_PROFILES.agency.category,
   "eco.academy.category": BUSINESS_PROFILES.academy.category,
   "eco.farmfund.category": BUSINESS_PROFILES.farmfund.category,
@@ -364,15 +362,18 @@ export const fr: Dictionary = {
   "home.cta.title": "Vous ne savez pas quelle porte ouvrir ?",
   "home.cta.body":
     "Dites-nous en une phrase ce dont vous avez besoin. L’équipe vous orientera vers la bonne entreprise et prendra le relais.",
-  "eco.category.enterprise.name": "Services digitaux aux entreprises",
-  "eco.category.enterprise.blurb":
-    "Ingénierie, design et IA encadrés par des chefs de projet dédiés.",
-  "eco.category.education.name": "Éducation et talents technologiques",
-  "eco.category.education.blurb":
-    "60 cours pratiques de compétences IA dans 6 écoles spécialisées.",
-  "eco.category.infrastructure.name": "Plateformes à venir",
-  "eco.category.infrastructure.blurb":
-    "SchoolOS, Express, Pay, Travel et NDH Health en préparation.",
+  "eco.category.tech-work.name": "Tech et Services Numériques",
+  "eco.category.tech-work.blurb":
+    "Apprenez des compétences numériques ou confiez vos projets à notre équipe.",
+  "eco.category.software.name": "Logiciels pour Entreprises",
+  "eco.category.software.blurb":
+    "Des plateformes prêtes à l'emploi pour boutiques, écoles et entreprises.",
+  "eco.category.commerce.name": "Commerce et Paiements",
+  "eco.category.commerce.blurb":
+    "Achats en ligne, livraison locale et paiements simples.",
+  "eco.category.impact.name": "Agriculture, Vie et Impact",
+  "eco.category.impact.blurb":
+    "Cycles agricoles suivis, santé, voyage et soutien communautaire.",
   "eco.agency.name": "NDH Agency",
   "eco.agency.tagline":
     "Ingénierie, design et automatisation IA de niveau entreprise, livrés par des équipes de chefs de projet dédiés.",
@@ -476,12 +477,6 @@ export const fr: Dictionary = {
   "metric.courses": "Cours pratiques de compétences IA",
   "metric.schools": "Écoles spécialisées Academy",
   "metric.departments": "Départements de services Agency",
-  "eco.category.agriculture.name": "Investissement agricole et coopératives",
-  "eco.category.agriculture.blurb":
-    "Contributions aux cycles agricoles, participations transparentes et répartition des bénéfices.",
-  "eco.category.commerce.name": "Commerce et infrastructure de vente",
-  "eco.category.commerce.blurb":
-    "Boutiques multivendeurs, produits physiques et numériques, livraison et paiement.",
   "eco.agency.category": "Services digitaux aux entreprises",
   "eco.academy.category": "Éducation et talents technologiques",
   "eco.farmfund.category": "Investissement agricole et agriculture coopérative",
@@ -592,12 +587,14 @@ export const ar: Dictionary = {
   "home.cta.title": "لا تعرف أي باب تفتح؟",
   "home.cta.body":
     "أخبرنا بما تحتاجه في جملة واحدة، وسيوجّهك الفريق إلى الشركة المناسبة ويتابع معك.",
-  "eco.category.enterprise.name": "خدمات رقمية للمؤسسات",
-  "eco.category.enterprise.blurb": "هندسة وتصميم وذكاء اصطناعي بإشراف فرق متخصصة لإدارة المشاريع.",
-  "eco.category.education.name": "التعليم والمواهب التقنية",
-  "eco.category.education.blurb": "60 دورة عملية لمهارات الذكاء الاصطناعي ضمن 6 مدارس متخصصة.",
-  "eco.category.infrastructure.name": "منصات قادمة",
-  "eco.category.infrastructure.blurb": "SchoolOS وExpress وPay وTravel وNDH Health قيد التطوير.",
+  "eco.category.tech-work.name": "التقنية والعمل الرقمي",
+  "eco.category.tech-work.blurb": "تعلّم مهارات رقمية عملية أو دع فريقنا يبني مشروعك.",
+  "eco.category.software.name": "برامج الأعمال",
+  "eco.category.software.blurb": "منصات جاهزة للمتاجر والمدارس والفرق النامية.",
+  "eco.category.commerce.name": "التجارة والمدفوعات",
+  "eco.category.commerce.blurb": "تسوق يومي عبر الإنترنت وتوصيل محلي ومدفوعات سهلة.",
+  "eco.category.impact.name": "الزراعة والحياة والأثر",
+  "eco.category.impact.blurb": "دورات زراعية موثقة وصحة وسفر ودعم مجتمعي.",
   "eco.agency.name": "NDH Agency",
   "eco.agency.tagline":
     "هندسة وتصميم وأتمتة بالذكاء الاصطناعي بمستوى مؤسسي تقدمها فرق متخصصة لإدارة المشاريع.",
@@ -701,10 +698,6 @@ export const ar: Dictionary = {
   "metric.courses": "دورات عملية لمهارات الذكاء الاصطناعي",
   "metric.schools": "مدارس أكاديمية متخصصة",
   "metric.departments": "أقسام خدمات الوكالة",
-  "eco.category.agriculture.name": "الاستثمار الزراعي والزراعة التعاونية",
-  "eco.category.agriculture.blurb": "تمويل دورات زراعية وحصص ملكية شفافة وتوزيع أرباح الحصاد.",
-  "eco.category.commerce.name": "التجارة والبنية التحتية للبيع",
-  "eco.category.commerce.blurb": "متاجر متعددة البائعين للمنتجات الرقمية والمادية والشحن والدفع.",
   "eco.agency.category": "خدمات رقمية للمؤسسات",
   "eco.academy.category": "التعليم والمواهب التقنية",
   "eco.farmfund.category": "الاستثمار الزراعي والزراعة التعاونية",

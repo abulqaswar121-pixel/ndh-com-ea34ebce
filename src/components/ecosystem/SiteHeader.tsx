@@ -111,7 +111,7 @@ export function SiteHeader() {
         <div className="nx-mega" role="region" aria-label="Our products">
           <div className="nx-mega-inner">
             <div className="nx-mega-col">
-              <p className="nx-mega-title">Active products</p>
+              <p className="nx-mega-title">Open now</p>
               <div className="nx-mega-feature">
                 {LIVE_SUBSIDIARIES.map((s) => (
                   <Link
@@ -137,7 +137,7 @@ export function SiteHeader() {
               </div>
             </div>
             <div className="nx-mega-col nx-mega-side">
-              <p className="nx-mega-title">In development</p>
+              <p className="nx-mega-title">Coming soon</p>
               <ul>
                 {COMING_SUBSIDIARIES.map((s) => {
                   const Icon = s.icon;
@@ -163,6 +163,7 @@ export function SiteHeader() {
         id="ndh-mobile-drawer"
         className={`nx-drawer${drawer ? " is-open" : ""}`}
         aria-hidden={!drawer}
+        inert={!drawer}
       >
         <div className="nx-drawer-inner">
           <Link to="/businesses" className="nx-drawer-main" tabIndex={drawer ? 0 : -1}>

@@ -1071,7 +1071,7 @@ export function respond(input: {
     for (const match of matches) {
       cards.push({
         kind: "course",
-        href: `/academy/${match.course.slug}`,
+        href: "https://academy.ndhnet.com",
         title: match.course.title,
         body: match.course.summary,
         meta: `${match.course.school} · ${match.reason}`,

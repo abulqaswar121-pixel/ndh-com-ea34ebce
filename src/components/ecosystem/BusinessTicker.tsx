@@ -10,17 +10,17 @@ import { SUBSIDIARIES, type SubsidiaryId } from "@/lib/ecosystem";
  */
 const DESCRIPTORS: Record<SubsidiaryId, string> = {
   academy: "Skills & AI Training",
-  agency: "Managed Tech & Media",
-  shopos: "Store Builder Platform",
-  schoolos: "Integrated School SaaS",
-  farmfund: "Verified Agri-Investment",
+  agency: "Websites, Design & Tech",
+  shopos: "Online Store Builder",
+  schoolos: "School Management Software",
+  farmfund: "Tracked Farm Funding",
   mall: "Online Marketplace",
-  cloud: "Software & AI Infrastructure",
-  express: "Logistics & Deliveries",
-  pay: "Payments & Wallet",
-  travel: "Travel & Mobility",
-  health: "Digital Health Systems",
-  foundation: "Tech Social Impact",
+  cloud: "Cloud Tools & AI Hosting",
+  express: "Local Parcel Delivery",
+  pay: "Online Payments & Payouts",
+  travel: "Flights & Holiday Trips",
+  health: "Online Care & Clinics",
+  foundation: "Scholarships & Youth Impact",
 };
 
 /**
