@@ -310,7 +310,7 @@ function Home() {
               <p className="nx-eyebrow">Roadmap</p>
               <h2>Coming soon from the NDH studio</h2>
               <p className="ndh-head-lead">
-                Seven platforms are in development. Each opens under its own{" "}
+                Eight products are in development. Each opens under its own{" "}
                 <span className="notranslate" translate="no">
                   ndhnet.com
                 </span>{" "}
@@ -318,20 +318,29 @@ function Home() {
               </p>
             </div>
           </div>
-          <div className="ndh-road-grid">
+          <ul className="ndh-pipe">
+            <li className="ndh-pipe-row">
+              <span className="ndh-pipe-pill">{ROADMAP_BADGE}</span>
+              <span className="ndh-pipe-name notranslate" translate="no">
+                NDH AI
+              </span>
+              <span className="ndh-pipe-desc">
+                In-house AI utilities and Naira-accessible Pro tool upgrades.
+              </span>
+            </li>
             {ROADMAP_ORDER.map((id) => (
-              <Link to="/businesses/$id" params={{ id }} className="ndh-road-card" key={id}>
-                <span className="ndh-road-badge">{ROADMAP_BADGE}</span>
-                <h3 className="notranslate" translate="no">
-                  {BUSINESS_PROFILES[id].name}
-                </h3>
-                <p>{ROADMAP_COPY[id]}</p>
-                <span className="ndh-road-more">
-                  Read overview <ArrowRight size={14} aria-hidden="true" />
-                </span>
-              </Link>
+              <li key={id}>
+                <Link to="/businesses/$id" params={{ id }} className="ndh-pipe-row is-link">
+                  <span className="ndh-pipe-pill">{ROADMAP_BADGE}</span>
+                  <span className="ndh-pipe-name notranslate" translate="no">
+                    {BUSINESS_PROFILES[id].name}
+                  </span>
+                  <span className="ndh-pipe-desc">{ROADMAP_COPY[id]}</span>
+                  <ArrowRight className="ndh-pipe-go" size={14} aria-hidden="true" />
+                </Link>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 

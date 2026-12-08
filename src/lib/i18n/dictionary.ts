@@ -24,7 +24,7 @@ export const en = {
   "nav.skip": "Skip to content",
   "nav.menu": "Menu",
   "nav.onThisSite": "On this site",
-  "nav.status": "Family snapshot",
+  "nav.status": "Ecosystem Overview",
   "nav.talkToUs": "Talk to us",
   "nav.family": "The family",
   "nav.familyLead": "Every business in the NDH family, grouped by what it does.",

@@ -108,6 +108,6 @@ describe("institutional landing content", () => {
       expect(item.a.trim().length).toBeGreaterThan(40);
     }
     expect(HOME_FAQ.some((item) => item.a.includes("contact@ndhnet.com"))).toBe(true);
-    expect(HOME_FAQ.some((item) => item.a.includes("+234 810 616 1121"))).toBe(true);
+    expect(HOME_FAQ.some((item) => item.a.includes("+234 902 993 2794"))).toBe(true);
   });
 });

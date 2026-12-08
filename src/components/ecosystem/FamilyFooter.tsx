@@ -117,6 +117,10 @@ export function FamilyFooter() {
                 <Phone size={14} />
                 <span dir="ltr">{contact.phone}</span>
               </a>
+              <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer">
+                <MessageCircle size={14} />
+                <span>WhatsApp</span>
+              </a>
               <a href={`mailto:${contact.email}`} title={copy.general}>
                 <Mail size={14} />
                 <span>{contact.email}</span>

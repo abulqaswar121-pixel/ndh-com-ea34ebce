@@ -1,8 +1,8 @@
 /** Public contact details shared by the gateway, footer and contact page. */
 export const SITE_CONTACT = {
   address: "Marmaron Nufawa Western Bye Pass, Sokoto, Nigeria",
-  phone: "0810 616 1121",
-  telephone: "+2348106161121",
+  phone: "+234 902 993 2794",
+  telephone: "+2349029932794",
   email: "contact@ndhnet.com",
   support: "support@ndhnet.com",
   whatsapp: "https://wa.me/2349029932794",

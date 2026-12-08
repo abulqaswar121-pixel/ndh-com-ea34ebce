@@ -48,6 +48,37 @@ const COVERS = {
 
 export const NEWS_POSTS: NewsPost[] = [
   {
+    slug: "ndhnet-global-launch",
+    title: "ndhnet.com goes global with five live NDH platforms",
+    excerpt:
+      "Our new home at ndhnet.com is live worldwide. Agency, Academy, ShopOS, SchoolOS and FarmFund each now open on their own ndhnet.com address.",
+    category: "Ecosystem",
+    publishedAt: "2026-12-08",
+    badge: "Global launch",
+    cover: COVERS.hub,
+    coverAlt: "The NDH open gateway identity over a dark navy backdrop",
+    blocks: [
+      {
+        paragraphs: [
+          "NDH now runs from one global address: ndhnet.com. From here you can reach every NDH business, read our news and talk to our team from anywhere in the world.",
+        ],
+      },
+      {
+        heading: "Our five live platforms",
+        bullets: [
+          "NDH Agency — agency.ndhnet.com",
+          "NDH Academy — academy.ndhnet.com",
+          "NDH ShopOS — shopos.ndhnet.com",
+          "NDH SchoolOS — schoolos.ndhnet.com",
+          "NDH FarmFund — farmfund.ndhnet.com",
+        ],
+        paragraphs: [
+          "Need help choosing? Call or WhatsApp +234 902 993 2794, or email contact@ndhnet.com.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "five-ndh-platforms-are-live",
     title: "Five NDH platforms are now live — and open to everyone",
     excerpt:

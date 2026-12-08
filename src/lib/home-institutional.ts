@@ -184,6 +184,6 @@ export const HOME_FAQ: { q: string; a: string }[] = [
   },
   {
     q: "How do I contact NDH directly?",
-    a: "Use the Talk to Us form, email contact@ndhnet.com, call +234 810 616 1121, or message us on WhatsApp. Our headquarters is Marmaron Nufawa Western Bye Pass, Sokoto, Nigeria.",
+    a: "Use the Talk to Us form, email contact@ndhnet.com, call or WhatsApp +234 902 993 2794. Our headquarters is Marmaron Nufawa Western Bye Pass, Sokoto, Nigeria.",
   },
 ];

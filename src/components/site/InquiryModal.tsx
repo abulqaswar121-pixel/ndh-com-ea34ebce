@@ -217,7 +217,10 @@ export function InquiryModal() {
             <Mail size={15} aria-hidden="true" /> {BRAND.email}
           </a>
           <a href={`tel:${SITE_CONTACT.telephone}`}>
-            <Phone size={15} aria-hidden="true" /> {SITE_CONTACT.telephone}
+            <Phone size={15} aria-hidden="true" /> <span dir="ltr">{SITE_CONTACT.phone}</span>
+          </a>
+          <a href={SITE_CONTACT.whatsapp} target="_blank" rel="noopener noreferrer">
+            <MessageCircle size={15} aria-hidden="true" /> WhatsApp {SITE_CONTACT.phone}
           </a>
           <span>
             <MapPin size={15} aria-hidden="true" /> {SITE_CONTACT.address}
