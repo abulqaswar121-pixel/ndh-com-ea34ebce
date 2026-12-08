@@ -478,3 +478,83 @@ generating anything.
 - `/black-friday/<brand>.mp4` served as `video/mp4` at the exact byte size stored
   in the archive record, thumbnails as `image/jpeg`; `/`, `/businesses`, `/news`,
   `/admin/login` and `/admin/studio` all still 200.
+
+## Institutional landing page (global venture studio positioning)
+
+The parent site now reads as a technology venture studio and software holding
+company for an international audience, without changing the Open Gateway
+palette, the logo or the five-language switcher.
+
+### Added
+
+- `src/lib/home-institutional.ts` — one source of truth for the institutional
+  copy: the four hero metric cards, the four Live Platforms filter tabs
+  (`All`, `NDH Suite`, `Tech & AI`, `Agri & Impact`) with the exact card blurbs,
+  the seven roadmap platforms with their `In Development` badge, the three
+  trust pillars and the six FAQ entries. The visible page and the JSON-LD read
+  from the same module, so they can never disagree.
+- `src/lib/inquiry.ts` — the global "Talk to Us" plumbing: `INQUIRY_TOPICS`
+  (Software Solutions, Custom Web Engineering, Academy for Teams, Agri
+  Investment, Partnership), `openInquiry()` which dispatches the `ndh:inquiry`
+  window event (a no-op during SSR), and `buildInquiryMailto()` /
+  `buildInquiryWhatsapp()` which turn a draft into a prefilled
+  `mailto:contact@ndhnet.com` or international WhatsApp message.
+- `src/components/site/InquiryModal.tsx` — one accessible dialog mounted in the
+  root route (`role="dialog"`, `aria-modal`, labelled fields, Escape and
+  backdrop close, body scroll lock, focus moved to the first field and returned
+  on close). Fields: Name, Work Email, Country/Region, Topic, Message; a
+  "Chat on WhatsApp" shortcut with the inquiry prefilled; the official contact
+  block (`contact@ndhnet.com`, `+234 810 616 1121`, Marmaron Nufawa Western Bye
+  Pass, Sokoto, Nigeria) underneath.
+- `src/lib/inquiry.test.ts`, `src/lib/home-institutional.test.ts` — 14 checks
+  covering the topic list, mailto/WhatsApp encoding, the five live subdomains,
+  the tab groups, the exact card copy, the roadmap set, the hero metrics, the
+  trust pillars and the FAQ used by the FAQPage schema.
+
+### Changed
+
+- `src/routes/index.tsx` — rebuilt around the institutional story:
+  - **Metadata** — new title (`NDH | Technology Venture Studio & Software
+    Holding Company`), the required description, canonical
+    `https://ndhnet.com/`, OpenGraph + Twitter `summary_large_image` with the
+    1200×630 share image and alt text, plus one JSON-LD `@graph` holding
+    Organization (`NAJEEB DIGITAL HUB (NDH)` with contact info and a
+    `subOrganization` node per live subdomain), WebSite (five languages) and
+    FAQPage.
+  - **Hero** — the specified headline and subheadline, the four metric cards
+    (5 Live Platforms · 60+ Tech & AI Courses · Sokoto HQ · Global Delivery ·
+    24/7 Direct Support), `Explore Platforms` smooth-scrolling to the live
+    platforms section and `Talk to Us` opening the inquiry dialog. One ticker
+    strip sits directly underneath; the duplicate business list is gone.
+  - **Live Platforms** — filterable grid; each card carries its institutional
+    copy, a **Open Platform** button to the exact `*.ndhnet.com` subdomain in a
+    new tab, and a quiet link to the overview page.
+  - **Roadmap** — a three-column `In Development` grid (Mall, Cloud, Express,
+    Pay, Travel, Health, Foundation) where each card links to
+    `/businesses/[slug]`.
+  - **Trust & security** — uptime/cloud reliability, data privacy (encryption,
+    NDPR, global standards) and dedicated engineering support, followed by a
+    compact visible FAQ that mirrors the FAQPage schema.
+- `src/components/ecosystem/SiteHeader.tsx` — the header and drawer CTAs are now
+  buttons that open the inquiry dialog; brand names in the mega-menu are marked
+  `notranslate`. No admin or staff link is added anywhere.
+- `src/components/PageShell.tsx` — the legacy "Talk to us" action opens the same
+  dialog.
+- `src/routes/__root.tsx` — mounts `<InquiryModal />` once for every route.
+- `src/lib/site-contact.ts` — official contact details
+  (`contact@ndhnet.com`, `+234 810 616 1121`, address with its comma) so the
+  footer, contact page and AI consultant all state the same thing.
+- `src/styles.css` — additive only: filter tabs, platform cards, roadmap grid,
+  FAQ accordion, the inquiry dialog, a four-up/2×2 metric layout and `button`
+  resets for the new CTAs. No existing selector is redefined.
+
+### Verified
+
+- `npx vitest run` → 35 pass, 0 fail (5 files); `npx tsc --noEmit` clean;
+  `npm run build` clean; ESLint + Prettier clean on every touched file.
+- `/`, `/businesses`, `/news`, `/contact`, `/admin/login` and `/admin/studio`
+  all 200. Home HTML checked for the exact title/description/canonical, the
+  1200×630 share image, `summary_large_image`, the Organization + WebSite +
+  FAQPage graph, five `Open Platform` targets on the exact subdomains, seven
+  `In Development` roadmap cards, the three trust pillars, `notranslate` brand
+  marks, and **zero** `/admin` or `/staff` links in navigation or footer.
