@@ -7,6 +7,7 @@ import { FamilyFooter } from "@/components/ecosystem/FamilyFooter";
 import { FamilyMenu } from "@/components/ecosystem/FamilyMenu";
 import { LanguageSwitcher } from "@/components/site/LanguageSwitcher";
 import { useI18n } from "@/lib/preferences";
+import { openInquiry } from "@/lib/inquiry";
 
 export function PageShell({
   children,
@@ -47,8 +48,12 @@ export function PageShell({
         <Link to="/" className="brand precision-brand" aria-label="Najeeb Digital Hub home">
           <NdhFamilySymbol />
           <span>
-            <strong translate="no" className="notranslate">NAJEEB</strong>
-            <small translate="no" className="notranslate">DIGITAL HUB</small>
+            <strong translate="no" className="notranslate">
+              NAJEEB
+            </strong>
+            <small translate="no" className="notranslate">
+              DIGITAL HUB
+            </small>
           </span>
         </Link>
         <nav className="desktop-nav">
@@ -63,9 +68,13 @@ export function PageShell({
         </nav>
         <div className="header-tools">
           <LanguageSwitcher />
-          <Link to="/contact" className="nav-action desktop-action">
+          <button
+            type="button"
+            className="nav-action desktop-action"
+            onClick={() => openInquiry("header")}
+          >
             {t("nav.talkToUs")}
-          </Link>
+          </button>
         </div>
       </header>
 

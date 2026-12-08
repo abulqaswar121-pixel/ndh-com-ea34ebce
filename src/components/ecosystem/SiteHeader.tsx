@@ -6,6 +6,7 @@ import { SUBSIDIARIES, LIVE_SUBSIDIARIES, COMING_SUBSIDIARIES } from "@/lib/ecos
 import { BUSINESS_PROFILES } from "@/lib/business-profiles";
 import { BUSINESS_DETAILS } from "@/lib/business-details";
 import { LanguageList, LanguageSwitcher } from "@/components/site/LanguageSwitcher";
+import { openInquiry } from "@/lib/inquiry";
 
 const LINKS = [
   { to: "/businesses", label: "Businesses" },
@@ -63,8 +64,12 @@ export function SiteHeader() {
         <Link to="/" className="nx-brand" aria-label="Najeeb Digital Hub home">
           <NdhFamilySymbol />
           <span>
-            <strong translate="no" className="notranslate">NAJEEB</strong>
-            <small translate="no" className="notranslate">DIGITAL HUB</small>
+            <strong translate="no" className="notranslate">
+              NAJEEB
+            </strong>
+            <small translate="no" className="notranslate">
+              DIGITAL HUB
+            </small>
           </span>
         </Link>
 
@@ -91,9 +96,9 @@ export function SiteHeader() {
 
         <div className="nx-actions">
           <LanguageSwitcher />
-          <Link to="/contact" className="nx-cta">
-            Talk to us <ArrowUpRight size={15} aria-hidden="true" />
-          </Link>
+          <button type="button" className="nx-cta" onClick={() => openInquiry("header")}>
+            Talk to Us <ArrowUpRight size={15} aria-hidden="true" />
+          </button>
           <button
             type="button"
             className="nx-burger"
@@ -129,7 +134,9 @@ export function SiteHeader() {
                       height={180}
                     />
                     <span>
-                      <strong>{BUSINESS_PROFILES[s.id].name}</strong>
+                      <strong className="notranslate" translate="no">
+                        {BUSINESS_PROFILES[s.id].name}
+                      </strong>
                       <small>{BUSINESS_PROFILES[s.id].category}</small>
                     </span>
                   </Link>
@@ -145,7 +152,9 @@ export function SiteHeader() {
                     <li key={s.id}>
                       <Link to="/businesses/$id" params={{ id: s.id }}>
                         <Icon size={15} aria-hidden="true" />
-                        {BUSINESS_PROFILES[s.id].name.replace("NDH ", "")}
+                        <span className="notranslate" translate="no">
+                          {BUSINESS_PROFILES[s.id].name.replace("NDH ", "")}
+                        </span>
                       </Link>
                     </li>
                   );
@@ -198,11 +207,22 @@ export function SiteHeader() {
               {l.label}
             </Link>
           ))}
-          <Link to="/contact" className="nx-drawer-cta" tabIndex={drawer ? 0 : -1}>
-            Talk to us <ArrowUpRight size={15} />
-          </Link>
+          <button
+            type="button"
+            className="nx-drawer-cta"
+            tabIndex={drawer ? 0 : -1}
+            onClick={() => {
+              setDrawer(false);
+              openInquiry("drawer");
+            }}
+          >
+            Talk to Us <ArrowUpRight size={15} aria-hidden="true" />
+          </button>
           <p className="nx-drawer-foot">
-            <Sparkles size={13} aria-hidden="true" /> NAJEEB DIGITAL HUB · ndhnet.com
+            <Sparkles size={13} aria-hidden="true" />
+            <span className="notranslate" translate="no">
+              NAJEEB DIGITAL HUB · ndhnet.com
+            </span>
           </p>
         </div>
       </div>

@@ -18,6 +18,7 @@ import { Toaster } from "sonner";
 import { DEFAULT_PREFERENCES, PreferencesProvider } from "../lib/preferences";
 import { DEFAULT_LOCALE, localeDirection } from "../lib/i18n/dictionary";
 import { readPreferences } from "../lib/preferences.functions";
+import { InquiryModal } from "../components/site/InquiryModal";
 const OmniHubChat = lazy(() =>
   import("@/components/omnihub/OmniHubChat").then((m) => ({ default: m.OmniHubChat })),
 );
@@ -176,6 +177,9 @@ function RootComponent() {
         <AuthProvider>
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
           <Outlet />
+          {/* One global "Talk to Us" dialog. Stays mounted so the header CTA on
+              any route can open it synchronously via the ndh:inquiry event. */}
+          <InquiryModal />
           {/* Browser-only widget (session storage, streaming fetch) — never SSR'd. */}
           <ClientOnly fallback={null}>
             <Suspense fallback={null}>
